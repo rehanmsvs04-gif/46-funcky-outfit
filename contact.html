@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contact - 46 Funky Outfit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">46<span>Funky</span> Outfit</div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contact-main">
+        <div class="container contact-grid">
+            <div class="contact-info">
+                <h1>📍 Visit Our Store</h1>
+                <div class="info-card">
+                    <h2>46 Funky Outfit</h2>
+                    <p>Bypass Road, Vaniyambadi<br>
+                    Tirupattur District<br>
+                    Tamil Nadu - 635751<br>
+                    India</p>
+                    <hr>
+                    <p>📞 <a href="tel:918072714199">80727 14199</a></p>
+                    <p>💬 <a href="https://wa.me/918072714199" target="_blank">80727 14199 (WhatsApp)</a></p>
+                    <p>📸 <a href="https://instagram.com/46_funky_outfit" target="_blank">@46_funky_outfit</a></p>
+                    <hr>
+                    <p>🕐 Mon-Sat: 10AM - 8PM<br>Sunday: 11AM - 6PM</p>
+                    <hr>
+                    <p>🌐 Since 2024 | Shipping all over India ✈️<br>❌ No COD (Prepaid only)</p>
+                    <div class="action-buttons">
+                        <button id="copy-address-btn" class="btn-secondary">📋 Copy Address</button>
+                        <a href="https://maps.app.goo.gl/pxej9ubHXTb4anTe9" target="_blank" class="btn-primary">🗺️ Open in Maps</a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <h2>Send us a Message</h2>
+                <form id="contact-form">
+                    <input type="text" id="contact-name" placeholder="Your Name *" required>
+                    <input type="email" id="contact-email" placeholder="Your Email *" required>
+                    <textarea id="contact-message" rows="5" placeholder="Your Message *" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+                <div id="form-success" class="success-message" style="display: none;">Message sent successfully! We'll get back to you soon.</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>46 Funky Outfit</h3>
+                <p>Men's Clothing Store</p>
+                <p>Since 2024</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="cart.html">Cart</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📞 80727 14199</p>
+                <p>💬 WhatsApp: 80727 14199</p>
+                <p>📸 @46_funky_outfit</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 46 Funky Outfit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-bar">
+        <a href="shop.html">🛍️ Shop</a>
+        <a href="cart.html">🛒 Cart (<span id="mobile-cart-count">0</span>)</a>
+        <a href="contact.html">📍 Contact</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

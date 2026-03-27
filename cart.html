@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Cart - 46 Funky Outfit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">46<span>Funky</span> Outfit</div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon">
+                <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="cart-main">
+        <div class="container">
+            <h1>Your Cart</h1>
+            <div id="cart-container">
+                <div id="cart-items-list"></div>
+                <div id="cart-summary">
+                    <h3>Order Summary</h3>
+                    <p>Total Items: <span id="cart-total-items">0</span></p>
+                    <p>Total Price: ₹<span id="cart-total-price">0</span></p>
+                    <button id="checkout-btn" class="btn-primary">Checkout</button>
+                </div>
+                <div id="empty-cart-message" class="empty-cart" style="display: none;">Your cart is empty. <a href="shop.html">Start Shopping</a></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Complete Your Order</h2>
+            <form id="address-form">
+                <h3>Personal Details</h3>
+                <input type="text" id="full-name" placeholder="Full Name *" required>
+                <input type="tel" id="phone" placeholder="Phone Number (10 digits) *" required pattern="[0-9]{10}">
+                <input type="email" id="email" placeholder="Email (Optional)">
+                
+                <h3>Address Details</h3>
+                <input type="text" id="house-no" placeholder="House/Flat No. *" required>
+                <input type="text" id="building" placeholder="Building Name *" required>
+                <input type="text" id="street" placeholder="Street/Road Name *" required>
+                <input type="text" id="area" placeholder="Area/Locality *" required>
+                <input type="text" id="landmark" placeholder="Landmark (Optional)">
+                <input type="text" id="city" placeholder="City *" required>
+                <input type="text" id="state" placeholder="State *" required>
+                <input type="text" id="pincode" placeholder="Pincode (6 digits) *" required pattern="[0-9]{6}">
+                
+                <div id="modal-order-summary" class="modal-order-summary"></div>
+                <button type="submit" id="place-order-btn" class="btn-primary">Place Order & Send to WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>46 Funky Outfit</h3>
+                <p>Men's Clothing Store</p>
+                <p>Since 2024</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="cart.html">Cart</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>📞 80727 14199</p>
+                <p>💬 WhatsApp: 80727 14199</p>
+                <p>📸 @46_funky_outfit</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 46 Funky Outfit. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-bar">
+        <a href="shop.html">🛍️ Shop</a>
+        <a href="cart.html">🛒 Cart (<span id="mobile-cart-count">0</span>)</a>
+        <a href="contact.html">📍 Contact</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
